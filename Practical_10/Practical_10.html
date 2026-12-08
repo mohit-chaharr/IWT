@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Student Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.5; margin: 20px; color: #111; }
+    .skip { position: absolute; left: -999px; }
+    .skip:focus { position: static; display: inline-block; margin-bottom: 10px; background: #000; color: #fff; padding: 6px 10px; }
+    a:focus, input:focus, textarea:focus, button:focus { outline: 2px solid #1d4ed8; outline-offset: 2px; }
+    label { display: block; margin-top: 10px; font-weight: bold; }
+    input, textarea { width: 320px; max-width: 100%; padding: 6px; margin-top: 4px; }
+    button { margin-top: 12px; padding: 8px 16px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to main content</a>
+
+  <header>
+    <h1>Accessible Student Portal</h1>
+    <nav aria-label="Main navigation">
+      <a href="#profile">Profile</a> | <a href="#query">Feedback</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="profile">
+      <h2>Student Profile</h2>
+      <img src="Mohit.jpeg" alt="Profile picture of student Mohit Singh" width="120" height="100">
+      <p><strong>Name:</strong> Mohit Singh | <strong>Roll No:</strong> 2610990563</p>
+      <p><strong>Email:</strong> mohit0563.becse26@chitkara.edu.in</p>
+    </section>
+
+    <section id="query">
+      <h2>Quick Feedback</h2>
+      <form action="#" method="post">
+        <label for="name">Full Name (Required)</label>
+        <input type="text" id="name" name="name" value="Mohit Singh" required aria-required="true">
+
+        <label for="roll">Roll Number</label>
+        <input type="text" id="roll" name="roll" value="2610990563" aria-describedby="roll-help">
+        <small id="roll-help">Enter your 10-digit university roll number.</small>
+
+        <label for="msg">Message (Required)</label>
+        <textarea id="msg" name="msg" rows="3" required aria-required="true"></textarea>
+        <button type="submit">Send Feedback</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

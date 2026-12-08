@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Pseudo-Classes & Elements</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f8fafc;color:#0f172a;margin:18px}
+.box{max-width:540px;background:#fff;border:1px solid #cbd5e1;border-radius:8px;padding:16px}
+h1{margin:0 0 4px;font-size:1.3rem}h1::before{content:">> ";color:#2563eb;font-weight:bold}
+.meta{color:#64748b;font-size:.86rem;margin:0 0 12px}
+ul{list-style:none;padding:0;margin:0 0 14px}li{padding:7px 10px;border-radius:4px}
+li:first-child{font-weight:bold}li:nth-child(even){background:#f1f5f9}
+.upd::after{content:" [Updated]";color:#dc2626;font-size:.78rem;font-weight:bold}
+button{padding:8px 14px;background:#2563eb;color:#fff;border:none;border-radius:5px;font-weight:bold;cursor:pointer}
+button:hover,button:focus{background:#1e3a8a;outline:2px solid #93c5fd}
+</style>
+</head>
+<body>
+<div class="box">
+<h1>Lab Practice Tracker</h1>
+<p class="meta">Mohit Singh | Roll No: 2610990563 | Group G9</p>
+<ul>
+<li>C & Linux Basics</li><li class="upd">HTML5 Forms</li>
+<li>Box Model & Flexbox</li><li class="upd">Pseudo-Classes & Elements</li>
+</ul>
+<button type="button">Mark Checked</button>
+</div>
+</body>
+</html>

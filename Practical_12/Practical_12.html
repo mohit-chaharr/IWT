@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Selectors, Specificity & Inheritance</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.5; background: #f8fafc; color: #0f172a; margin: 18px; }
+    .card { max-width: 620px; background: #fff; border: 1px solid #cbd5e1; border-radius: 6px; padding: 16px; }
+    .card > h2 { margin: 0 0 6px; border-bottom: 2px solid #2563eb; padding-bottom: 6px; }
+    .meta { color: #64748b; font-size: 0.9rem; }
+    p { color: #1d4ed8; }
+    .note { color: #15803d; font-weight: 600; }
+    #goal { color: #b91c1c; font-weight: 700; background: #fef2f2; padding: 6px 8px; border-left: 3px solid #dc2626; }
+    a[target="_blank"] { color: #c2410c; text-decoration: none; font-weight: 600; }
+    a[href^="mailto:"] { color: #0369a1; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Mohit Singh (Roll No: 2610990563)</h2>
+    <p class="meta">B.E. CSE (Group G9), Chitkara University</p>
+    <p>Element selector: Practicing C, Linux, and HTML5/CSS3.</p>
+    <p class="note">Class selector (.note): Overrides element color.</p>
+    <p class="note" id="goal">ID selector (#goal): Highest specificity among these rules.</p>
+    <p>
+      Email: <a href="mailto:mohit0563.becse26@chitkara.edu.in">mohit0563.becse26@chitkara.edu.in</a> 
+
+      <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_selectors" target="_blank">MDN Guide</a>
+    </p>
+  </div>
+</body>
+</html>

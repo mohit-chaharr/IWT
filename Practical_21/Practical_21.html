@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Optimized Event Portal</title>
+  <style>
+    *{box-sizing:border-box}body{font-family:Arial,sans-serif;margin:0;padding:12px;background:#f1f5f9;color:#0f172a;line-height:1.4}
+    .box{max-width:980px;margin:0 auto;background:#fff;border:1px solid #cbd5e1;border-radius:8px;padding:14px 16px}
+    header{border-bottom:1px solid #e2e8f0;padding-bottom:6px;margin-bottom:8px}h1{margin:0 0 2px;font-size:1.3rem}.meta{margin:0;font-size:.84rem;color:#475569;font-weight:bold}
+    .intro{margin:0 0 10px;font-size:.86rem;color:#334155}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    figure{margin:0;background:#f8fafc;border:1px solid #cbd5e1;border-radius:6px;padding:8px}img{width:100%;height:145px;object-fit:cover;border-radius:4px;display:block}
+    .title{margin-top:6px;font-size:.88rem;font-weight:bold;color:#1e3a8a}.desc{margin:2px 0 0;font-size:.8rem;color:#475569}
+    .sum{margin-top:10px;background:#eff6ff;border-left:4px solid #2563eb;padding:7px 10px;border-radius:4px;font-size:.82rem}
+    @media(max-width:768px){.grid{grid-template-columns:1fr}img{height:175px}}
+  </style>
+</head>
+<body>
+  <div class="box">
+    <header><h1>Campus Event Gallery — Performance & Media</h1><p class="meta">Mohit Singh | Roll No: 2610990563 | Group G9</p></header>
+    <p class="intro">Tested across screen sizes with CSS Grid, explicit <code>width</code>/<code>height</code> (prevents CLS), and <code>loading="lazy"</code>.</p>
+    <div class="grid">
+      <figure><img src="ch.1.jfif" alt="Event 1" width="300" height="145" loading="lazy"><figcaption><div class="title">Highlight 1</div><p class="desc">Initial session setup with clean card framing.</p></figcaption></figure>
+      <figure><img src="ch.2.jpg" alt="Event 2" width="300" height="145" loading="lazy"><figcaption><div class="title">Highlight 2</div><p class="desc">Activity view cropped via <code>object-fit: cover</code>.</p></figcaption></figure>
+      <figure><img src="ch.3.jpeg" alt="Event 3" width="300" height="145" loading="lazy"><figcaption><div class="title">Highlight 3</div><p class="desc">Student participation aligned across grid columns.</p></figcaption></figure>
+    </div>
+    <div class="sum"><strong>Summary:</strong> Multi-viewport tested • CLS-safe dimensions • Lazy loading & compact CSS.</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration | Chitkara University</title>
+</head>
+<body>
+  <h1>Student Registration Portal</h1>
+  <p>Mohit Singh | Roll No: 2610990563 | B.E. CSE (Group G9)</p>
+  <hr>
+  <form action="#" method="post">
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="name" value="Mohit Singh" required><br><br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" value="mohit0563.becse26@chitkara.edu.in" required><br><br>
+    <label for="pass">Password:</label>
+    <input type="password" id="pass" name="pass" value="Portal@2026" required><br><br>
+    <label>Gender:</label>
+    <input type="radio" id="m" name="gender" value="Male" checked> <label for="m">Male</label>
+    <input type="radio" id="f" name="gender" value="Female"> <label for="f">Female</label><br><br>
+    <label>Skills:</label>
+    <input type="checkbox" id="c" name="skills" value="C" checked> <label for="c">C</label>
+    <input type="checkbox" id="py" name="skills" value="Python" checked> <label for="py">Python</label>
+    <input type="checkbox" id="web" name="skills" value="HTML5"> <label for="web">HTML5</label><br><br>
+    <label for="branch">Branch:</label>
+    <select id="branch" name="branch">
+      <option value="cse-g9" selected>B.E. CSE (Group G9)</option>
+      <option value="cse-ai">B.E. CSE (AI)</option>
+      <option value="ece">B.E. ECE</option>
+    </select><br><br>
+    <label for="addr">Address:</label><br>
+    <textarea id="addr" name="addr" rows="2" cols="36">Armstrong Hostel, Chitkara University, Punjab</textarea><br><br>
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </form>
+</body>
+</html>

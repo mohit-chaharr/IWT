@@ -1,0 +1,48 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f1f5f9; color: #0f172a; }
+    header { background: #0f172a; color: #fff; padding: 10px 18px; }
+    nav a { color: #e2e8f0; text-decoration: none; margin-right: 12px; font-size: 0.9rem; }
+    main { max-width: 580px; margin: 16px auto; background: #fff; padding: 16px; border-radius: 6px; }
+    .notice { background: #eff6ff; border-left: 3px solid #2563eb; padding: 8px; margin-bottom: 12px; font-size: 0.88rem; }
+    select, textarea { width: 100%; padding: 6px; margin: 4px 0 10px; border: 1px solid #cbd5e1; border-radius: 4px; box-sizing: border-box; }
+    button { padding: 6px 12px; border: none; border-radius: 4px; cursor: pointer; }
+    .ok { background: #2563eb; color: #fff; }
+    .rst { background: #e2e8f0; margin-left: 6px; }
+    #msg { display: none; margin-top: 8px; padding: 8px; background: #dcfce7; color: #166534; border-radius: 4px; font-size: 0.88rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Student Portal</strong>
+    <nav><a href="#info">Info</a> <a href="#form">Form</a> <a href="#note">Note</a></nav>
+  </header>
+  <main>
+    <div class="notice"><strong>Update:</strong> Keep lab files ready for evaluation.</div>
+    <section id="info">
+      <h2>Mohit Singh</h2>
+      <p>Roll No: 2610990563 | B.E. CSE (Group G9)</p>
+    </section>
+    <section id="form">
+      <h2>Help Desk</h2>
+      <form onsubmit="event.preventDefault(); document.getElementById('msg').style.display='block';">
+        <label for="cat">Topic</label>
+        <select id="cat"><option>Lab Work</option><option>Attendance</option></select>
+        <label for="txt">Query</label>
+        <textarea id="txt" rows="2" required></textarea>
+        <button type="submit" class="ok">Submit</button>
+        <button type="reset" class="rst" onclick="document.getElementById('msg').style.display='none';">Reset</button>
+      </form>
+      <div id="msg">Query submitted!</div>
+    </section>
+    <section id="note">
+      <h2>Guidelines</h2>
+      <p>Check links and layout in browser before submission.</p>
+    </section>
+  </main>
+</body>
+</html>

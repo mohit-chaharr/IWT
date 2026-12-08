@@ -1,0 +1,29 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Transforms, Transitions & Animations</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f8fafc;color:#0f172a;margin:20px;text-align:center}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.tag{display:inline-block;background:#dc2626;color:#fff;font-size:.78rem;font-weight:bold;padding:4px 10px;border-radius:12px;animation:pulse 1.6s infinite;margin-bottom:14px}
+.card{max-width:290px;margin:0 auto;padding:16px;background:#fff;border:1px solid #cbd5e1;border-radius:8px;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 8px 18px rgba(15,23,42,.12)}
+.card img{width:70px;height:70px;object-fit:cover;border-radius:50%;border:2px solid #2563eb;transition:transform .3s}
+.card:hover img{transform:rotate(5deg) scale(1.05)}
+h2{margin:10px 0 4px;font-size:1.1rem}p{margin:3px 0;font-size:.88rem;color:#475569}
+button{margin-top:10px;padding:7px 14px;background:#2563eb;color:#fff;border:none;border-radius:5px;font-weight:bold;cursor:pointer;transition:background .25s,transform .2s}
+button:hover{background:#1d4ed8;transform:scale(1.05)}button:active{transform:scale(.96)}
+</style>
+</head>
+<body>
+<div class="tag">LAB ACTIVE</div>
+<div class="card">
+<img src="Mohit.jpeg" alt="Mohit Singh">
+<h2>Mohit Singh</h2>
+<p>Roll No: 2610990563 | Group G9</p>
+<p>CSS transforms, transitions & keyframes</p>
+<button type="button">Hover / Click</button>
+</div>
+</body>
+</html>
